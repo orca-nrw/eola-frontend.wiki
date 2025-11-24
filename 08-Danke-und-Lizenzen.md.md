@@ -2,6 +2,7 @@
 title: Danke und Lizenzen.md
 ---
 
+
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -175,8 +176,8 @@ EOLA steht unter der **MIT-Lizenz**.
 Die Software darf genutzt, verändert und weitergegeben werden, solange die Lizenzinformationen erhalten bleiben.
 
 ### Lizenzlinks
-- [EOLA Frontend (Unity)](https://git.uni-wuppertal.de/colab/qf-colab/-/blob/develop/LICENSE)  
-- [EOLA Backend](https://git.uni-wuppertal.de/colab/qf-colab-backend/-/blob/master/LICENSE)
+- [EOLA Frontend (Unity)](https://git.uni-wuppertal.de/colab/eola-frontend/-/blob/develop/LICENSE)  
+- [EOLA Backend](https://git.uni-wuppertal.de/colab/eola-backend/-/blob/master/LICENSE)
 
 ---
 
