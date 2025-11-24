@@ -1,6 +1,7 @@
 ---
 title: Support und Kontakt.md
 ---
+
 # 09 – Support & Kontakt
 
 ## ☎️ Überblick
@@ -31,8 +32,8 @@ Da EOLA nicht mehr aktiv weiterentwickelt wird, steht dir die vollständige **Do
 - die Anwendung für eigene Lehrkontexte weiterzuverwenden.
 
 ### 🔧 Repositories & Dokumentation
-- [EOLA Frontend (Unity)](https://git.uni-wuppertal.de/colab/qf-colab/)  
-- [EOLA Backend](https://git.uni-wuppertal.de/colab/qf-colab-backend/)  
+- [EOLA Frontend (Unity)](https://git.uni-wuppertal.de/colab/eola-frontend/)  
+- [EOLA Backend](https://git.uni-wuppertal.de/colab/eola-backend/)  
 - [EOLA Wiki & Anleitungen (GitLab)](https://git.uni-wuppertal.de/colab/)
 
 ### 🧠 Technische Hinweise
