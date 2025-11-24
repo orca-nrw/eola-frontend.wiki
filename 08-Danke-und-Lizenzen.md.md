@@ -4,6 +4,7 @@ title: Danke und Lizenzen.md
 
 
 
+
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -29,8 +30,8 @@ EOLA ist Teil des Projekts **EhLSa** (Erweiterte Hochschullehre durch Soziale In
 Jan Samus · Keno Even · Jannis Lauer · David Lieb  
 
 **Lizenz:** MIT  
-- [Frontend (Unity)](https://git.uni-wuppertal.de/colab/qf-colab/-/blob/develop/LICENSE)  
-- [Backend](https://git.uni-wuppertal.de/colab/qf-colab-backend/-/blob/master/LICENSE)
+- [EOLA Frontend](https://git.uni-wuppertal.de/colab/eola-frontend/-/blob/develop/LICENSE)  
+- [EOLA Backend](https://git.uni-wuppertal.de/colab/eola-backend/-/blob/master/LICENSE)
 
 ---
 
