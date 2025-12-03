@@ -3,6 +3,7 @@ title: Danke und Lizenzen.md
 ---
 
 
+
 # 08 – Danke & Lizenzen
 
 ## :sparkling_heart: Dank & Anerkennung
@@ -106,33 +107,32 @@ Die Inhalte stehen – soweit nicht anders angegeben – unter
 
 #### Poster im Planspielraum
 
-**Englischraum:**
+**Englischraum:**  
+- *Flag of the United Kingdom* – Autor: Unbekannt – Lizenz: Public Domain  
+  [Link](https://en.wikipedia.org/wiki/File:Flag_of_the_United_Kingdom.svg)  
+- *Flag of the United States (DDD-F-416E specifications)* – Autoren: Dbenbenn et al. – Lizenz: Public Domain  
+  [Link](https://de.wikipedia.org/wiki/Flagge_der_Vereinigten_Staaten#/media/Datei:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)
 
-- _Flag of the United Kingdom_ – Public Domain
-- _Flag of the United States_ – Public Domain
+**Erdkunderaum:**  
+- *Karte der Welt (TUBS)* – Lizenz: CC-BY-SA 3.0  
+  [Link](https://commons.wikimedia.org/w/index.php?curid=22345141)
 
-**Erdkunderaum:**
+**Geschichtsraum:**  
+- *HMW AB 2251.1: Schulwandbild „Die Teilung Deutschlands“*  
+  Autor: *Mitte Museum / Bezirksamt Mitte von Berlin* – Lizenz: CC0  
+  [Link](https://nat.museum-digital.de/object/1484665)
 
-- _Karte der Welt (TUBS)_ –\
-  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de)
+**Musikraum:**  
+- *Notenwerte.jpg* – Autor: Hondali – Lizenz: CC BY-SA 4.0  
+  [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Notenwerte.jpg)  
+- *Parts_of_a_musical_note.svg* – Autor: F l a n k e r – Lizenz: Public Domain  
+  [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Parts_of_a_musical_note.svg)
 
-**Geschichtsraum:**
-
-- _Schulwandbild „Die Teilung Deutschlands“_ –\
-  [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de)
-
-**Musikraum:**
-
-- _Notenwerte.jpg_ –\
-  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)
-- _Parts of a musical note.svg_ – Public Domain
-
-**Spanischraum:**
-
-- _Puns Poster_ – Alexandra Katsnelson –\
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de)
+**Spanischraum:**  
+- *Puns Poster* – Alexandra Katsnelson - [CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode.de)
 
 ---
+
 
 ### :books: Objektbibliothek
 
