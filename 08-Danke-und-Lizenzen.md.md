@@ -1,73 +1,72 @@
 ---
 title: Danke und Lizenzen.md
 ---
-
-
-
-
-
 # 08 – Danke & Lizenzen
 
-## 💖 Dank & Anerkennung
+## :sparkling_heart: Dank & Anerkennung
 
-Ein herzliches **Dankeschön** an alle, die das Projekt **EOLA – Virtueller Erlebnisort Lehramt** möglich gemacht haben.  
-EOLA ist Teil des Projekts **EhLSa** (Erweiterte Hochschullehre durch Soziale Interaktion) an der  
+Ein herzliches **Dankeschön** an alle, die das Projekt **EOLA – Virtueller Erlebnisort Lehramt** möglich gemacht haben.\
+EOLA ist Teil des Projekts **EhLSa** (Erweiterte Hochschullehre durch Soziale Interaktion) an der\
 **Bergischen Universität Wuppertal** und wurde mit Unterstützung der **Stiftung Innovation in der Hochschullehre** entwickelt.
 
 ### Projektpartner & Förderer
-- Stiftung Innovation in der Hochschullehre  
-- Bergische Universität Wuppertal  
-- Projekt EhLSa  
-- Quantumfrog GmbH  
-- ZIM MediaLab  
+
+- Stiftung Innovation in der Hochschullehre
+- Bergische Universität Wuppertal
+- Projekt EhLSa
+- Quantumfrog GmbH
+- ZIM MediaLab
 - Projektteam CoLaB (EhLSa, Q1)
 
 ---
 
-## 🎮 Entwicklung des Multiplayer-Games EOLA
+## :video_game: Entwicklung des Multiplayer-Games EOLA
 
-**Entwicklung:** Quantumfrog GmbH  
-**Entwicklerteam:**  
-Jan Samus · Keno Even · Jannis Lauer · David Lieb  
+**Entwicklung:** Quantumfrog GmbH\
+**Entwicklerteam:**\
+Jan Samus · Keno Even · Jannis Lauer · David Lieb
 
-**Lizenz:** MIT  
-- [EOLA Frontend](https://git.uni-wuppertal.de/colab/eola-frontend/-/blob/develop/LICENSE)  
+**Lizenz:** MIT
+
+- [EOLA Frontend](https://git.uni-wuppertal.de/colab/eola-frontend/-/blob/develop/LICENSE)
 - [EOLA Backend](https://git.uni-wuppertal.de/colab/eola-backend/-/blob/master/LICENSE)
 
 ---
 
-## 🧩 Konzept & Weiterentwicklung
+## :puzzle_piece: Konzept & Weiterentwicklung
 
-**Team CoLaB (Bergische Universität Wuppertal):**  
-Prof. Dr. Gela Preisfeld · Eva Parusel  
-Lisa Kutsch · Alexandra Katsnelson · Christina Klöpper  
-Nadine Petzka · Yaser Alkharat · Kevin Stegemann  
-Sophia Gavryushina · Bernhard Wallenfels  
+**Team CoLaB (Bergische Universität Wuppertal):**\
+Prof. Dr. Gela Preisfeld · Eva Parusel\
+Lisa Kutsch · Alexandra Katsnelson · Christina Klöpper\
+Nadine Petzka · Yaser Alkharat · Kevin Stegemann\
+Sophia Gavryushina · Bernhard Wallenfels
 
 ---
 
-## 🪄 Lizenzen der genutzten 3D-Objekte, Bilder, Videos & Audios
+## :magic_wand: Lizenzen der genutzten 3D-Objekte, Bilder, Videos & Audios
 
-Alle hier nicht genannten Objekte und Designs wurden vom Team CoLaB erstellt und sind unter der Lizenz  
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) nachnutzbar.  
+Alle hier nicht genannten Objekte und Designs wurden vom Team CoLaB erstellt und sind unter der Lizenz\
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) nachnutzbar.
 
-Die Inhalte stehen – soweit nicht anders angegeben – unter  
+Die Inhalte stehen – soweit nicht anders angegeben – unter
 
-[CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de): https://creativecommons.org/publicdomain/zero/1.0/legalcode.de  
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de): https://creativecommons.org/publicdomain/zero/1.0/legalcode.de
+[CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de): https://creativecommons.org/publicdomain/zero/1.0/legalcode.de
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de): https://creativecommons.org/publicdomain/zero/1.0/legalcode.de 
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.de): https://creativecommons.org/licenses/by-sa/4.0/legalcode.de
+
 (siehe ausführliche Liste unten).
 
-### 🎨 Design & UI
-- UI-Design & Logo – **Christina Klöpper** –  
+### :art: Design & UI
+
+- UI-Design & Logo – **Christina Klöpper** –\
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de)
 
 ---
 
-### 🏫 Gebäude & Räume
+### :school: Gebäude & Räume
 
-| Objekt / Raum | Autor*in | Lizenz |
-|----------------|-----------|---------|
+| Objekt / Raum | Autor\*in | Lizenz |
+|---------------|-----------|--------|
 | Schulgebäude | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Museum „Schnörkelpfad“ | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Museum Bilder | — | ??? |
@@ -78,26 +77,27 @@ Die Inhalte stehen – soweit nicht anders angegeben – unter
 
 ---
 
-### 🎓 EOP – Expedition Praktikum
+### :mortar_board: EOP – Expedition Praktikum
 
 | Bereich | Beteiligte | Lizenz |
-|----------|-------------|---------|
+|---------|------------|--------|
 | Inhalt & Didaktik | Eva Parusel · Stefanie Kötter-Mathes · Lisa Kutsch | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Design | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Radio | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 
 ---
 
-### 🧍 Avatare
-- Avatare erstellt mit **Ready Player Me**  
-  *(Avatar-Login über „Sign in with Ready Player Me“, danach individuelle Anpassung und Rückkehr ins Spiel.)*
+### :person_standing: Avatare
+
+- Avatare erstellt mit **Ready Player Me**\
+  _(Avatar-Login über „Sign in with Ready Player Me“, danach individuelle Anpassung und Rückkehr ins Spiel.)_
 
 ---
 
-### 🧠 Planspielraum
+### :brain: Planspielraum
 
 | Bereich | Beteiligte | Lizenz |
-|----------|-------------|---------|
+|---------|------------|--------|
 | Design | Alexandra Katsnelson | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Umsetzung Raum | Kevin Stegemann | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Objekte | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
@@ -105,33 +105,38 @@ Die Inhalte stehen – soweit nicht anders angegeben – unter
 
 #### Poster im Planspielraum
 
-**Englischraum:**  
-- *Flag of the United Kingdom* – Public Domain  
-- *Flag of the United States* – Public Domain  
+**Englischraum:**
 
-**Erdkunderaum:**  
-- *Karte der Welt (TUBS)* –  
+- _Flag of the United Kingdom_ – Public Domain
+- _Flag of the United States_ – Public Domain
+
+**Erdkunderaum:**
+
+- _Karte der Welt (TUBS)_ –\
   [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de)
 
-**Geschichtsraum:**  
-- *Schulwandbild „Die Teilung Deutschlands“* –  
+**Geschichtsraum:**
+
+- _Schulwandbild „Die Teilung Deutschlands“_ –\
   [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de)
 
-**Musikraum:**  
-- *Notenwerte.jpg* –  
-  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)  
-- *Parts of a musical note.svg* – Public Domain  
+**Musikraum:**
 
-**Spanischraum:**  
-- *Puns Poster* – Alexandra Katsnelson –  
+- _Notenwerte.jpg_ –\
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)
+- _Parts of a musical note.svg_ – Public Domain
+
+**Spanischraum:**
+
+- _Puns Poster_ – Alexandra Katsnelson –\
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de)
 
 ---
 
-### 📚 Objektbibliothek
+### :books: Objektbibliothek
 
-| Objekt | Autor*in | Lizenz |
-|---------|-----------|---------|
+| Objekt | Autor\*in | Lizenz |
+|--------|-----------|--------|
 | Superlehrkraft | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Lehrerpult | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Kerze | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
@@ -157,25 +162,26 @@ Die Inhalte stehen – soweit nicht anders angegeben – unter
 
 ---
 
-### 🔊 Sounds
+### :loud_sound: Sounds
 
-- Sound Effect by u_l36yarkevq – via Pixabay  
-- Sound Effect by freesound_community – via Pixabay  
+- Sound Effect by u_l36yarkevq – via Pixabay
+- Sound Effect by freesound_community – via Pixabay
 
 ---
 
-## 🪪 Lizenz & Weitergabe
+## :identification_card: Lizenz & Weitergabe
 
-EOLA steht unter der **MIT-Lizenz**.  
+EOLA steht unter der **MIT-Lizenz**.\
 Die Software darf genutzt, verändert und weitergegeben werden, solange die Lizenzinformationen erhalten bleiben.
 
 ### Lizenzlinks
-- [EOLA Frontend](https://git.uni-wuppertal.de/colab/eola-frontend/-/blob/develop/LICENSE)  
+
+- [EOLA Frontend](https://git.uni-wuppertal.de/colab/eola-frontend/-/blob/develop/LICENSE)
 - [EOLA Backend](https://git.uni-wuppertal.de/colab/eola-backend/-/blob/master/LICENSE)
 
 ---
 
-## 🔗 Weiterführend
+## :link: Weiterführend
 
-➡ Weiter zu [09 – Support & Kontakt](./09-Support-und-Kontakt.md)  
-⬅ Zurück zu [07 – Zukunft & Weiterentwicklung](./07-Zukunft-Weiterentwicklung.md)
+:arrow_right: Weiter zu [09 – Support & Kontakt](./09-Support-und-Kontakt.md)\
+:arrow_left: Zurück zu [07 – Zukunft & Weiterentwicklung](./07-Zukunft-Weiterentwicklung.md)
