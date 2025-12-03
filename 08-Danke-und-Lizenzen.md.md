@@ -5,6 +5,7 @@ title: Danke und Lizenzen.md
 
 
 
+
 # 08 – Danke & Lizenzen
 
 ## :sparkling_heart: Dank & Anerkennung
@@ -130,7 +131,7 @@ Die Inhalte stehen – soweit nicht anders angegeben – unter
   [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Parts_of_a_musical_note.svg)
 
 **Spanischraum:**  
-- *Puns Poster* – Alexandra Katsnelson - [CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode.de)
+- *Puns Poster* – Alexandra Katsnelson – [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de)
 
 ---
 
