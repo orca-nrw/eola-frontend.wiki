@@ -3,6 +3,7 @@ title: Danke und Lizenzen.md
 ---
 
 
+
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -53,6 +54,7 @@ Die Inhalte stehen – soweit nicht anders angegeben – unter
 [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de): https://creativecommons.org/publicdomain/zero/1.0/legalcode.de  
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de): https://creativecommons.org/publicdomain/zero/1.0/legalcode.de
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.de): https://creativecommons.org/licenses/by-sa/4.0/legalcode.de
+
 (siehe ausführliche Liste unten).
 
 ### 🎨 Design & UI
