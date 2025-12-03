@@ -4,6 +4,7 @@ title: Danke und Lizenzen.md
 
 
 
+
 # 08 – Danke & Lizenzen
 
 ## :sparkling_heart: Dank & Anerkennung
@@ -163,12 +164,13 @@ Die Inhalte stehen – soweit nicht anders angegeben – unter
 
 ---
 
-### :loud_sound: Sounds
+### 🔊 Sounds
 
-- Sound Effect by u_l36yarkevq – via Pixabay
-- Sound Effect by freesound_community – via Pixabay
+- Sound Effect by [u_l36yarkevq](https://pixabay.com/de/users/u_l36yarkevq-44329532/) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects/)  
+- Sound Effect by [freesound_community](https://pixabay.com/de/users/freesound_community-46691455/) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects/)
 
 ---
+
 
 ## :identification_card: Lizenz & Weitergabe
 
