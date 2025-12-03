@@ -5,6 +5,7 @@ title: Danke und Lizenzen.md
 
 
 
+
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -47,7 +48,10 @@ Sophia Gavryushina · Bernhard Wallenfels
 
 ## 🪄 Lizenzen der genutzten 3D-Objekte, Bilder, Videos & Audios
 
-*(Alle hier nicht genannten Objekte und Designs wurden vom Team CoLaB erstellt und sind unter der Lizenz **CC-BY** nachnutzbar.)*
+*(Alle hier nicht genannten Objekte und Designs wurden vom Team CoLaB erstellt und sind unter der Lizenz CC-BY nachnutzbar. Die Inhalte stehen – soweit nicht anders angegeben – unter CC0, CC BY 4.0 und CC BY-SA 4.0 (siehe ausführliche Liste unten). Die entsprechenden Lizenztexte sind hier zu finden:  
+CC0: https://creativecommons.org/publicdomain/zero/1.0/legalcode.de  
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/legalcode.de  
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)*
 
 ### 🎨 Design & UI
 - UI-Design & Logo – **Christina Klöpper (CC-BY)**
