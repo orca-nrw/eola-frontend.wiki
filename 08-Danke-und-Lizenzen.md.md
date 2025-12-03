@@ -4,6 +4,7 @@ title: Danke und Lizenzen.md
 
 
 
+
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
