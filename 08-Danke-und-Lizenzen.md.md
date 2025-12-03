@@ -6,6 +6,7 @@ title: Danke und Lizenzen.md
 
 
 
+
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -65,7 +66,7 @@ CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)*
 | Schulgebäude | Christina Klöpper | CC-BY |
 | Museum „Schnörkelpfad“ | Christina Klöpper | CC-BY |
 | Museum Bilder | — | ??? |
-| Museum „Geschichte der Schule“ | Schulmuseum Dortmund | Lizenz ??? |
+| Museum „Geschichte der Schule“ | Schulmuseum Dortmund | CC-BY |
 | Scala 1–6 | Christina Klöpper | CC-BY |
 | Scala Ja–Nein | Christina Klöpper | CC-BY |
 | Stellwände | Christina Klöpper | CC-BY |
@@ -158,21 +159,6 @@ CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)*
 
 - Sound Effect by [u_l36yarkevq](https://pixabay.com/de/users/u_l36yarkevq-44329532/) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects/)  
 - Sound Effect by [freesound_community](https://pixabay.com/de/users/freesound_community-46691455/) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects/)
-
----
-
-### 🪵 Texturen
-
-| Textur | Autor*in | Lizenz / Quelle |
-|----------|-----------|----------------|
-| Gras | Bernhard Wallenfels | CC0 (tbd) |
-| Beton | Bernhard Wallenfels | CC0 (tbd) |
-| Holzboden | Bernhard Wallenfels | CC0 (tbd) |
-| Steinboden | Bernhard Wallenfels | CC0 (tbd) |
-| Dunkles Holz | Bernhard Wallenfels | CC0 (tbd) |
-| Weitere Texturen | Bernhard Wallenfels | CC0 / CC-BY (tbd) |
-
-*(Hinweis: Quellen und Lizenzen der Texturen werden abschließend von Bernhard Wallenfels überprüft und nachgetragen.)*
 
 ---
 
