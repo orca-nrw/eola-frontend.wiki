@@ -1,12 +1,6 @@
 ---
 title: Danke und Lizenzen.md
 ---
-
-
-
-
-
-
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -49,37 +43,41 @@ Sophia Gavryushina · Bernhard Wallenfels
 
 ## 🪄 Lizenzen der genutzten 3D-Objekte, Bilder, Videos & Audios
 
-*(Alle hier nicht genannten Objekte und Designs wurden vom Team CoLaB erstellt und sind unter der Lizenz CC-BY nachnutzbar. Die Inhalte stehen – soweit nicht anders angegeben – unter CC0, CC BY 4.0 und CC BY-SA 4.0 (siehe ausführliche Liste unten). Die entsprechenden Lizenztexte sind hier zu finden:  
-CC0: https://creativecommons.org/publicdomain/zero/1.0/legalcode.de  
-CC BY 4.0: https://creativecommons.org/licenses/by/4.0/legalcode.de  
-CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)*
+*(Alle hier nicht genannten Objekte und Designs wurden vom Team CoLaB erstellt und sind unter der Lizenz  
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) nachnutzbar.  
+Die Inhalte stehen – soweit nicht anders angegeben – unter  
+[CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de),  
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) und  
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)  
+(siehe ausführliche Liste unten).)*
 
 ### 🎨 Design & UI
-- UI-Design & Logo – **Christina Klöpper (CC-BY)**
+- UI-Design & Logo – **Christina Klöpper** –  
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de)
 
 ---
 
 ### 🏫 Gebäude & Räume
 
-| Objekt / Raum | Autor*in | Lizenz / Quelle |
-|----------------|-----------|------------------|
-| Schulgebäude | Christina Klöpper | CC-BY |
-| Museum „Schnörkelpfad“ | Christina Klöpper | CC-BY |
+| Objekt / Raum | Autor*in | Lizenz |
+|----------------|-----------|---------|
+| Schulgebäude | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Museum „Schnörkelpfad“ | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Museum Bilder | — | ??? |
-| Museum „Geschichte der Schule“ | Schulmuseum Dortmund | CC-BY |
-| Scala 1–6 | Christina Klöpper | CC-BY |
-| Scala Ja–Nein | Christina Klöpper | CC-BY |
-| Stellwände | Christina Klöpper | CC-BY |
+| Museum „Geschichte der Schule“ | Schulmuseum Dortmund | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Scala 1–6 | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Scala Ja–Nein | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Stellwände | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 
 ---
 
 ### 🎓 EOP – Expedition Praktikum
 
-| Bereich | Beteiligte | Lizenz / Quelle |
-|----------|-------------|-----------------|
-| Inhalt & Didaktik | Eva Parusel · Stefanie Kötter-Mathes · Lisa Kutsch | CC-BY |
-| Design | Christina Klöpper | CC-BY |
-| Radio | Sophia Gavryushina | CC-BY |
+| Bereich | Beteiligte | Lizenz |
+|----------|-------------|---------|
+| Inhalt & Didaktik | Eva Parusel · Stefanie Kötter-Mathes · Lisa Kutsch | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Design | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Radio | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 
 ---
 
@@ -91,38 +89,35 @@ CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)*
 
 ### 🧠 Planspielraum
 
-| Bereich | Beteiligte | Lizenz / Quelle |
-|----------|-------------|-----------------|
-| Design | Alexandra Katsnelson | CC-BY |
-| Umsetzung Raum | Kevin Stegemann | CC-BY |
-| Objekte | Sophia Gavryushina | CC-BY |
-| Texte & Bilder | Lisa Kutsch · Jule Lorleberg · Alexandra Katsnelson | CC-BY |
+| Bereich | Beteiligte | Lizenz |
+|----------|-------------|---------|
+| Design | Alexandra Katsnelson | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Umsetzung Raum | Kevin Stegemann | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Objekte | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Texte & Bilder | Lisa Kutsch · Jule Lorleberg · Alexandra Katsnelson | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 
 #### Poster im Planspielraum
 
 **Englischraum:**  
-- *Flag of the United Kingdom* – Autor: Unbekannt – Lizenz: Public Domain  
-  [Link](https://en.wikipedia.org/wiki/File:Flag_of_the_United_Kingdom.svg)  
-- *Flag of the United States (DDD-F-416E specifications)* – Autoren: Dbenbenn et al. – Lizenz: Public Domain  
-  [Link](https://de.wikipedia.org/wiki/Flagge_der_Vereinigten_Staaten#/media/Datei:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)
+- *Flag of the United Kingdom* – Public Domain  
+- *Flag of the United States* – Public Domain  
 
 **Erdkunderaum:**  
-- *Karte der Welt (TUBS)* – Lizenz: CC-BY-SA 3.0  
-  [Link](https://commons.wikimedia.org/w/index.php?curid=22345141)
+- *Karte der Welt (TUBS)* –  
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de)
 
 **Geschichtsraum:**  
-- *HMW AB 2251.1: Schulwandbild „Die Teilung Deutschlands“*  
-  Autor: *Mitte Museum / Bezirksamt Mitte von Berlin* – Lizenz: CC0  
-  [Link](https://nat.museum-digital.de/object/1484665)
+- *Schulwandbild „Die Teilung Deutschlands“* –  
+  [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de)
 
 **Musikraum:**  
-- *Notenwerte.jpg* – Autor: Hondali – Lizenz: CC BY-SA 4.0  
-  [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Notenwerte.jpg)  
-- *Parts_of_a_musical_note.svg* – Autor: F l a n k e r – Lizenz: Public Domain  
-  [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Parts_of_a_musical_note.svg)
+- *Notenwerte.jpg* –  
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)  
+- *Parts of a musical note.svg* – Public Domain  
 
 **Spanischraum:**  
-- *Puns Poster* – Alexandra Katsnelson (CC-BY)
+- *Puns Poster* – Alexandra Katsnelson –  
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de)
 
 ---
 
@@ -130,35 +125,35 @@ CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)*
 
 | Objekt | Autor*in | Lizenz |
 |---------|-----------|---------|
-| Superlehrkraft | Christina Klöpper | CC-BY |
-| Lehrerpult | Sophia Gavryushina | CC-BY |
-| Kerze | Sophia Gavryushina | CC-BY |
-| Eisblock | Sophia Gavryushina | CC-BY |
-| Zitrone | Sophia Gavryushina | CC-BY |
-| Kleeblatt | Sophia Gavryushina | CC-BY |
-| Sonne | Sophia Gavryushina | CC-BY |
-| Regenwolke | Sophia Gavryushina | CC-BY |
-| Herz | Sophia Gavryushina | CC-BY |
-| Topfblume | Sophia Gavryushina | CC-BY |
-| Kaffeetasse | Sophia Gavryushina | CC-BY |
-| Tasse | Sophia Gavryushina | CC-BY |
-| Stift | Sophia Gavryushina | CC-BY |
-| Bücher | Sophia Gavryushina | CC-BY |
-| Globus | Bernhard Wallenfels | CC-BY |
-| Donut | — | CC0 |
-| Figur weiblich | — | CC0 |
-| Figur männlich | — | CC0 |
-| E-Piano | Sophia Gavryushina | CC-BY |
-| Pavillon | Christina Klöpper | CC-BY |
-| Würfel / Cubus / Sphäre | — | CC0 |
-| Abstimmung: Neutral / Positiv / Negativ | — | CC0 |
+| Superlehrkraft | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Lehrerpult | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Kerze | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Eisblock | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Zitrone | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Kleeblatt | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Sonne | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Regenwolke | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Herz | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Topfblume | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Kaffeetasse | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Tasse | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Stift | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Bücher | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Globus | Bernhard Wallenfels | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Donut | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de) |
+| Figur weiblich | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de) |
+| Figur männlich | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de) |
+| E-Piano | Sophia Gavryushina | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Pavillon | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Würfel / Cubus / Sphäre | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de) |
+| Abstimmung: Neutral / Positiv / Negativ | — | [CC0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.de) |
 
 ---
 
 ### 🔊 Sounds
 
-- Sound Effect by [u_l36yarkevq](https://pixabay.com/de/users/u_l36yarkevq-44329532/) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects/)  
-- Sound Effect by [freesound_community](https://pixabay.com/de/users/freesound_community-46691455/) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects/)
+- Sound Effect by u_l36yarkevq – via Pixabay  
+- Sound Effect by freesound_community – via Pixabay  
 
 ---
 
