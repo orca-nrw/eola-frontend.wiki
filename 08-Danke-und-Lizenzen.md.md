@@ -6,6 +6,7 @@ title: Danke und Lizenzen.md
 
 
 
+
 # 08 – Danke & Lizenzen
 
 ## :sparkling_heart: Dank & Anerkennung
@@ -74,7 +75,7 @@ Die Inhalte stehen – soweit nicht anders angegeben – unter
 | Schulgebäude | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Museum „Schnörkelpfad“ | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Museum Bilder | — | ??? |
-| Museum „Geschichte der Schule“ | Schulmuseum Dortmund | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
+| Museum Bilder „Geschichte der Schule“ | Lisa Kutsch | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Scala 1–6 | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Scala Ja–Nein | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
 | Stellwände | Christina Klöpper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.de) |
