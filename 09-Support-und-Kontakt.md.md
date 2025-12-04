@@ -5,6 +5,7 @@ title: Support und Kontakt.md
 
 
 
+
 # 09 – Support & Kontakt
 
 ## ☎️ Überblick
@@ -84,4 +85,4 @@ Die Software selbst ist unter der **MIT-Lizenz** frei verfügbar.
 
 ## 🔗 Zurück zum Start
 
-⬅ Zurück zur Startseite [01 – Home](./01_Home.md)
+⬅ Zurück zur Startseite [01 – Home](01_Home)
